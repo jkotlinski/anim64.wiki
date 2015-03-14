@@ -1,4 +1,4 @@
-### Animation screen
+## Animation screen
 
 *     Return: next screen
 *     Shift+Return: prev screen
@@ -16,13 +16,17 @@
 *     Del: Delete (backspace)
 *     Clr (Shift+Home): Import Linde anim (special Hack n Trade feature) 
 
-### Movie screen
+## Movie screen
 
 A movie is a list of animations.
+
+### Columns
 
 *     FILE = filename
 *     DUR. = duration in 60 Hz ticks
 *     SPD = speed. 0 = fastest, 255 = slowest 
+
+### Key Presses
 
 *     Run/Stop: Preview movie with start from highlighted animation
 *     F1: Load movie
