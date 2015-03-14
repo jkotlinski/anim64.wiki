@@ -1,4 +1,4 @@
-#summary anim64 file formats
+# anim64 file formats
 
 ## Datastorm 2012 version
 
@@ -55,9 +55,7 @@ For following frames:
 
 Special meanings within unpacked frame...
 
-{{{
-0x3e8: (border_color << 4) | (bg_color)
-}}}
+`0x3e8: (border_color << 4) | (bg_color)`
 
 ### Onefiler format
 
